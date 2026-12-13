@@ -94,7 +94,7 @@ Debian/Ubuntu
 .. sourcecode:: bash
 
     # Install packages
-    apt install mock createrepo-c rpm dnf gnupg2
+    apt install mock createrepo-c rpm dnf gnupg2 systemd-container
 
 RHEL/Rocky/Fedora
 ~~~~~~~~~~~~~~~~~

@@ -44,7 +44,7 @@ jobs:
           wget -qO - https://kakwa.github.io/debian-rpm-build-tools/GPG-KEY.pub | gpg --dearmor | sudo tee /etc/apt/trusted.gpg.d/debian-rpm-build-tools.gpg > /dev/null
           echo "deb [arch=$(dpkg --print-architecture)] https://kakwa.github.io/debian-rpm-build-tools/deb.${VERSION_CODENAME}.$(dpkg --print-architecture)/ ${VERSION_CODENAME} main" | sudo tee /etc/apt/sources.list.d/debian-rpm-build-tools.list
           sudo apt update
-          sudo apt install -y mock createrepo-c rpm dnf gnupg2
+          sudo apt install -y mock createrepo-c rpm dnf gnupg2 systemd-container
           # Install Debian/Ubuntu tools
           sudo apt install -y make debhelper reprepro cowbuilder wget jq
           sudo apt install -y debian-archive-keyring debian-keyring debian-ports-archive-keyring ubuntu-keyring
