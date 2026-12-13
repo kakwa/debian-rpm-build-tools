@@ -2,7 +2,7 @@
 NAME = distribution-gpg-keys
 
 # Version
-VERSION = 1.117
+VERSION = 1.125
 
 UPSTREAM_RELEASE = 1
 

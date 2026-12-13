@@ -1,12 +1,12 @@
 # Name of the package
 NAME = mock
 
-VERSION = 6.7
+VERSION = 6.9
 
 UPSTREAM_RELEASE = 1
 
 # Revision number 
-RELEASE = 2
+RELEASE = 1
 
 # URL of the project 
 URL=https://github.com/rpm-software-management/mock/releases/download

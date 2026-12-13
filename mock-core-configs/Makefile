@@ -2,7 +2,7 @@
 NAME = mock-core-configs
 
 # Version
-VERSION = 44.2
+VERSION = 45.1
 
 UPSTREAM_RELEASE = 1
 

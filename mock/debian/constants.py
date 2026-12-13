@@ -5,7 +5,7 @@
 import os.path
 import sys
 
-VERSION = "6.7"  
+VERSION = "6.9"
 SYSCONFDIR = "/etc/"
 PYTHONDIR = os.path.dirname(os.path.realpath(sys.argv[0]))
 import mockbuild
